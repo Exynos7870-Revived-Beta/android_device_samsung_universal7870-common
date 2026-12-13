@@ -124,3 +124,14 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.dalvik.vm.enable_uffd_gc=false \
     ro.lmk.use_psi=false \
     ro.lmk.use_minfree_levels=true
+
+# Debugging & HWUI & Dexopt optimizations
+PRODUCT_PRODUCT_PROPERTIES += \
+    persist.logd.size=4M \
+    debug.fdsan=warn_once \
+    debug.hwui.renderer=skiagl \
+    ro.hwui.use_vulkan=false \
+    pm.dexopt.first-boot=verify \
+    pm.dexopt.boot-after-ota=verify \
+    pm.dexopt.install=speed-profile \
+    pm.dexopt.bg-dexopt=speed-profile

@@ -437,3 +437,9 @@ $(shell cp -r device/samsung/universal7870-common/configs/clang/ld prebuilts/cla
 
 # call the proprietary setup
 $(call inherit-product, vendor/samsung/universal7870-common/universal7870-common-vendor.mk)
+
+# Debugging tools (userdebug/eng builds only)
+PRODUCT_PACKAGES_DEBUG += \
+    strace \
+    lldb-server \
+    simpleperf
