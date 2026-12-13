@@ -83,7 +83,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # sdcardfs
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.sys.sdcardfs=true
+    external_storage.sdcardfs.enabled=false
 
 # LiveDisplay
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -118,3 +118,9 @@ PRODUCT_PROPERTY_OVERRIDES += \
 PRODUCT_PROPERTY_OVERRIDES += \
    ro.control_privapp_permissions=log
 
+
+# Android 17 / 3.18 Kernel Fallbacks
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.dalvik.vm.enable_uffd_gc=false \
+    ro.lmk.use_psi=false \
+    ro.lmk.use_minfree_levels=true
